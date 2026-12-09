@@ -1,3 +1,12 @@
+> ### Support
+> **If this project helps you, a small donation would mean a lot: I'd like to buy a plane ticket to spend New Year's with my family. Thank you! 🙂**
+>
+> **PayPal:** [☕ $5](https://paypal.me/EdenEko/5USD) · [$10](https://paypal.me/EdenEko/10USD) · [$15](https://paypal.me/EdenEko/15USD) · [$20](https://paypal.me/EdenEko/20USD) · [any amount](https://paypal.me/EdenEko)
+>
+> **USDT (TRC20 / Tron): `TNgv4mS487ehi96rg5TF5Lgij9fbtASXMM`**
+>
+> **Send USDT on the TRC20 (Tron) network only; funds sent on another network can be lost.**
+
 # Ryzen 7900X iGPU passthrough: Windows 11 on Arch Linux
 
 A documented working configuration for passing an AMD Raphael integrated GPU to a Windows 11 libvirt VM, viewing it through Looking Glass B7, and working around a reproducible GPU reset/Code 43 problem.
